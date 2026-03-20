@@ -1,5 +1,5 @@
 # UIUC Legislative Intelligence Platform
-
+https://huggingface.co/spaces/tajoshi2/RAG_Pipeline
 An AI-powered platform that transforms unstructured legislative text into structured, actionable insights to support data-driven decision-making at the University of Illinois.
 
 ---
